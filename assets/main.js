@@ -13,3 +13,17 @@ const observer = new IntersectionObserver(entries => {
   });
 }, { rootMargin: '-45% 0px -50% 0px' });
 document.querySelectorAll('main section[id]').forEach(s => observer.observe(s));
+
+// Projects: one panel open at a time, shown below the row of cards
+const toggles = document.querySelectorAll('.project-toggle');
+toggles.forEach(btn => btn.addEventListener('click', () => {
+  const opening = btn.getAttribute('aria-expanded') !== 'true';
+  toggles.forEach(b => {
+    b.setAttribute('aria-expanded', 'false');
+    document.getElementById(b.getAttribute('aria-controls')).hidden = true;
+  });
+  if (opening) {
+    btn.setAttribute('aria-expanded', 'true');
+    document.getElementById(btn.getAttribute('aria-controls')).hidden = false;
+  }
+}));

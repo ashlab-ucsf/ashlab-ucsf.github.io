@@ -128,24 +128,48 @@
     <!-- PROJECTS -->
     <section id="projects" class="section">
       <h2>Projects</h2>
-      <ul class="cards">
-        <!-- Template: copy this <li> for each current project -->
-        <li class="card">
-          <img src="images/placeholder-photo.svg" alt="" width="400" height="260">
-          <h3>MR thermometry for FUS dose and targeting</h3>
-          <p>Short description of the project, its question, and methods. Placeholder.</p>
-        </li>
-        <li class="card">
-          <img src="images/placeholder-photo.svg" alt="" width="400" height="260">
-          <h3>FUS to deep brain circuits involved in motor learning</h3>
-          <p>Short description of the project, its question, and methods. Placeholder.</p>
-        </li>
-        <li class="card">
-          <img src="images/placeholder-photo.svg" alt="" width="400" height="260">
-          <h3>Blood brain barrier opening with FUS and ECM dosimetry</h3>
-          <p>Short description of the project, its question, and methods. Placeholder.</p>
-        </li>
-      </ul>
+      <!-- Template: each project needs a card AND a panel with matching numbers (--i and project-N). -->
+      <div class="projects">
+        <div class="project-card" style="--i:1">
+          <h3>
+            <button type="button" class="project-toggle" aria-expanded="false" aria-controls="project-1">
+              <img src="images/placeholder-photo.svg" alt="" width="400" height="260">
+              <span class="project-title">MR thermometry for FUS dose and targeting</span>
+              <span class="chevron" aria-hidden="true"></span>
+            </button>
+          </h3>
+        </div>
+        <div class="project-card" style="--i:2">
+          <h3>
+            <button type="button" class="project-toggle" aria-expanded="false" aria-controls="project-2">
+              <img src="images/placeholder-photo.svg" alt="" width="400" height="260">
+              <span class="project-title">FUS to deep brain circuits involved in motor learning</span>
+              <span class="chevron" aria-hidden="true"></span>
+            </button>
+          </h3>
+        </div>
+        <div class="project-card" style="--i:3">
+          <h3>
+            <button type="button" class="project-toggle" aria-expanded="false" aria-controls="project-3">
+              <img src="images/placeholder-photo.svg" alt="" width="400" height="260">
+              <span class="project-title">Blood brain barrier opening with FUS and ECM dosimetry</span>
+              <span class="chevron" aria-hidden="true"></span>
+            </button>
+          </h3>
+        </div>
+        <div class="project-panel" id="project-1" style="--i:1" hidden>
+          <h4 class="visually-hidden">MR thermometry for FUS dose and targeting</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+        </div>
+        <div class="project-panel" id="project-2" style="--i:2" hidden>
+          <h4 class="visually-hidden">FUS to deep brain circuits involved in motor learning</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+        </div>
+        <div class="project-panel" id="project-3" style="--i:3" hidden>
+          <h4 class="visually-hidden">Blood brain barrier opening with FUS and ECM dosimetry</h4>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+        </div>
+      </div>
     </section>
 
     <!-- PUBLICATIONS -->
