@@ -111,7 +111,7 @@ h2 {
 
 /* Cards (projects, news) */
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 2.5rem 2rem; }
-.card img { width: 100%; aspect-ratio: 400 / 260; object-fit: cover; margin-bottom: 1rem; }
+.card img { width: 100%; aspect-ratio: 340 / 290; object-fit: cover; margin-bottom: 1rem; }
 .card h3 { font-size: 1.2rem; font-weight: 400; margin-bottom: .4rem; }
 .card p { margin: 0; }
 .date { color: var(--muted); font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; margin-bottom: .3rem !important; }
