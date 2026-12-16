@@ -6,7 +6,8 @@ Static site (plain HTML/CSS/JS, no build step) for GitHub Pages.
 index.html          single scrolling page: Home, Research, People, Projects, Publications, News
 accessibility.html  accessibility page (required by UCSF policy)
 assets/style.css    all styling; colors live in :root at the top
-assets/main.js      footer year + active-tab highlighting
+assets/main.js      footer year + research dropdowns
+assets/fonts/       Staatliches (title, tabs) + Libre Franklin (everything else), OFL licensed
 images/             photos (placeholders for now)
 ```
 
