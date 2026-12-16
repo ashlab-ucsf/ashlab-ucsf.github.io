@@ -57,7 +57,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .lockup { display: flex; align-items: baseline; gap: .6rem; text-decoration: none; }
 .lockup-ucsf { font-weight: 700; letter-spacing: .02em; }
-.lockup-lab { font-family: var(--sans); font-weight: 500; font-size: 1.2rem; padding-left: .6rem; border-left: 1px solid var(--muted); }
+.lockup-lab { font-family: var(--display); font-weight: 400; font-size: 1.4rem; letter-spacing: .06em; padding-left: .6rem; border-left: 1px solid var(--muted); }
 .site-header nav ul { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; }
 .site-header nav a {
   text-decoration: none; font-family: var(--display); font-size: 1.15rem; letter-spacing: .08em; text-transform: uppercase;
