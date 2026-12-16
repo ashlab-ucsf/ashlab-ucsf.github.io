@@ -3,8 +3,7 @@
 Static site (plain HTML/CSS/JS, no build step) for GitHub Pages.
 
 ```
-index.html          single scrolling page: Home, Research, People, Publications, News
-projects/           one page per research project (linked from the Research cards)
+index.html          single scrolling page: Home, Research, People, Projects, Publications, News
 accessibility.html  accessibility page (required by UCSF policy)
 assets/style.css    all styling; colors live in :root at the top
 assets/main.js      footer year + active-tab highlighting
